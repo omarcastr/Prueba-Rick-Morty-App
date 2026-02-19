@@ -1,7 +1,6 @@
 import { vi, describe, it, expect } from 'vitest';
 import { render, screen } from '@testing-library/react';
 
-// Bloqueo preventivo
 vi.mock('@csstools/css-calc', () => ({}));
 vi.mock('@asamuzakjp/css-color', () => ({}));
 

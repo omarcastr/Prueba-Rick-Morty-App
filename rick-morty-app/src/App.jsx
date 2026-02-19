@@ -13,8 +13,7 @@ function App() {
   const { items, status, page, info, searchName, statusFilter } = useSelector(state => state.characters);
   const favorites = useSelector(state => state.favorites) || [];
 
-  // Sincronización: Filtramos favoritos localmente por el estado seleccionado
-  const filteredFavorites = favorites.filter(fav => 
+    const filteredFavorites = favorites.filter(fav => 
     !statusFilter || fav.status.toLowerCase() === statusFilter.toLowerCase()
   );
 
@@ -77,13 +76,13 @@ function App() {
                   isFavorite={isFav(char.id)}
                   onToggleFavorite={(c) => dispatch(toggleFavorite(c))}
                   onClick={setSelectedChar}
-                  // CAMBIO AQUÍ: Enviamos la señal de la vista actual
+                  
                   isFavoritesView={view === 'favs'} 
                 />
               ))}
             </div>
 
-            {/* Mensajes de Estado Vacío Estilizados */}
+            {}
             {((view === 'all' && items.length === 0) || (view === 'favs' && filteredFavorites.length === 0)) && (
               <div className="empty-state-container">
                 <div className="empty-state-card">
@@ -97,7 +96,7 @@ function App() {
               </div>
             )}
 
-            {/* Paginación con Badge de Píldora */}
+            {}
             {view === 'all' && info.pages > 1 && (
               <div className="pagination">
                 <button disabled={page === 1} onClick={() => dispatch(setPage(page - 1))}>

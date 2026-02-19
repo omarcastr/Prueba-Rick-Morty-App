@@ -1,9 +1,7 @@
-/* =========================================
-   VARIABLES Y ESTILOS GLOBALES
-   ========================================= */
+
 :root {
-  --primary: #00b5cc;    /* Azul Rick */
-  --secondary: #b2df28;  /* Verde Portal */
+  --primary: #00b5cc;    
+  --secondary: #b2df28;  
   --dark: #202329;
   --light: #f5f5f5;
   --white: #ffffff;
@@ -26,9 +24,6 @@ body {
   padding: 20px;
 }
 
-/* =========================================
-   HEADER, LOGO Y BUSCADOR
-   ========================================= */
 .header {
   text-align: center;
   padding: 40px 0;
@@ -62,9 +57,7 @@ body {
   box-shadow: 0 0 10px rgba(0, 181, 204, 0.2);
 }
 
-/* =========================================
-   BOTONES UNIFICADOS (Navegación y Filtros)
-   ========================================= */
+
 .nav, .filter-buttons {
   display: flex;
   justify-content: center;
@@ -88,7 +81,6 @@ body {
   text-transform: capitalize;
 }
 
-/* Efecto Hover (Verde Portal) */
 .nav button:hover,
 .filter-btn:hover {
   background-color: var(--secondary);
@@ -98,7 +90,6 @@ body {
   box-shadow: var(--shadow-portal);
 }
 
-/* Estado Activo (Seleccionado) */
 .nav button.active, 
 .filter-btn.active {
   background-color: var(--primary);
@@ -123,9 +114,6 @@ body {
   letter-spacing: 1px;
 }
 
-/* =========================================
-   GRID Y TARJETAS DE PERSONAJES
-   ========================================= */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -185,9 +173,6 @@ body {
   transform: scale(1.2);
 }
 
-/* =========================================
-   SPINNER DE PORTAL
-   ========================================= */
 .loader-container {
   display: flex;
   flex-direction: column;
@@ -220,9 +205,6 @@ body {
 @keyframes spin { 100% { transform: rotate(360deg); } }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
 
-/* =========================================
-   PAGINACIÓN
-   ========================================= */
 .pagination {
   display: flex;
   justify-content: center;
@@ -237,9 +219,6 @@ body {
   color: var(--dark);
 }
 
-/* =========================================
-   MODAL DE DETALLES
-   ========================================= */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -292,9 +271,7 @@ body {
   padding-bottom: 5px;
 }
 
-/* =========================================
-   PAGINACIÓN MEJORADA
-   ========================================= */
+
 .pagination {
   display: flex;
   justify-content: center;
@@ -304,12 +281,11 @@ body {
   padding-bottom: 40px;
 }
 
-/* Aplicamos el estilo unificado de tus otros botones */
 .pagination button {
   background-color: var(--white);
   color: var(--primary);
   border: 2px solid var(--primary);
-  padding: 8px 20px; /* Un poco más compactos */
+  padding: 8px 20px; 
   border-radius: 50px;
   font-weight: 700;
   font-size: 0.9rem;
@@ -321,7 +297,6 @@ body {
   gap: 8px;
 }
 
-/* Efecto Hover (Verde Portal) */
 .pagination button:not(:disabled):hover {
   background-color: var(--secondary);
   border-color: var(--secondary);
@@ -330,7 +305,6 @@ body {
   box-shadow: var(--shadow-portal);
 }
 
-/* Estilo para el texto de la página */
 .pagination span {
   font-weight: 800;
   color: var(--dark);
@@ -349,7 +323,6 @@ body {
   color: #999;
 }
 
-/* Contenedor del mensaje cuando no hay resultados */
 .empty-msg-container {
   display: flex;
   flex-direction: column;
@@ -359,7 +332,7 @@ body {
   margin: 40px auto;
   max-width: 500px;
   background-color: var(--white);
-  border: 2px solid var(--secondary); /* Verde Portal */
+  border: 2px solid var(--secondary); 
   border-radius: 20px;
   box-shadow: var(--shadow);
   text-align: center;
@@ -378,7 +351,6 @@ body {
   margin-top: 10px;
 }
 
-/* Resalte para el estado seleccionado */
 .status-highlight {
   color: var(--primary);
   text-transform: uppercase;
@@ -399,24 +371,20 @@ body {
   text-align: center;
 }
 
-/* Estilo para el mensaje de lista vacía */
 .empty-message {
   background-color: #ffffff;
-  border-radius: 15px; /* Bordes redondeados como tus tarjetas */
+  border-radius: 15px; 
   padding: 40px;
   text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra suave */
-  margin: 40px auto; /* Centrado horizontal y margen vertical */
-  max-width: 500px; /* Ancho máximo para que no se vea muy estirado */
-  color: #666; /* Color de texto gris oscuro */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+  margin: 40px auto; 
+  max-width: 500px; 
+  color: #666; 
   font-size: 1.2rem;
   font-weight: 500;
-  border: 2px solid #f0f0f0; /* Un borde sutil */
+  border: 2px solid #f0f0f0;
 }
 
-/* =========================================
-   ESTILOS PARA MENSAJES DE ESTADO VACÍO
-   ========================================= */
 .empty-state-container {
   display: flex;
   justify-content: center;
@@ -427,9 +395,9 @@ body {
 
 .empty-state-card {
   background-color: var(--white);
-  border: 3px dashed var(--secondary); /* Verde portal punteado */
+  border: 3px dashed var(--secondary); 
   padding: 40px;
-  border-radius: 25px; /* Consistencia con tus tarjetas */
+  border-radius: 25px;
   text-align: center;
   max-width: 450px;
   box-shadow: var(--shadow);
@@ -451,13 +419,10 @@ body {
   line-height: 1.5;
 }
 
-/* =========================================
-   ESTILO DE "BADGE" PARA LA PAGINACIÓN
-   ========================================= */
 .page-badge {
   background-color: var(--white);
   padding: 8px 25px;
-  border-radius: 50px; /* Estilo píldora idéntico a tus botones */
+  border-radius: 50px; 
   font-weight: 800;
   color: var(--dark);
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);

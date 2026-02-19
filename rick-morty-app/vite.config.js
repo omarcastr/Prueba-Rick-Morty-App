@@ -15,11 +15,10 @@ export default defineConfig({
     globals: true,
     environment: 'jsdom',
     setupFiles: './src/setupTests.js',
-    css: false, // Ignora el CSS por completo
-    // Vitest 4 usa pool directamente
+    css: false,
     pool: 'vmThreads', 
     browser: {
-      enabled: false // Asegúrate de que no esté buscando un navegador
+      enabled: false 
     }
   },
 })
